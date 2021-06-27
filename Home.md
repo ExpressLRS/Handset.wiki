@@ -7,7 +7,7 @@ There's a gotcha on the order of assembly; if you put the MCU on too early you c
 1. Solder the MCU (don't forget the 2x4 pins)
 1. Add the second pinstrip for the radio
 1. Add the sockets for the active filter (use turned pin if building with the FNW case as the lower profile gives more vertical space)
-1. Add the remaining sockets for switches
+1. Add the remaining sockets for switches etc
 
 There are two options for power, either supply regulated 5V to the 5V-IN connector or use a 2S lipo on the 2SBAT connector and add a buck converter with 5V output using the 5VBUCK pin header (untested). The + connector on the 2SBAT input is used for battery voltage monitoring, so if using regulated 5V input, connect the unregulated battery voltage to the 2SBAT + pin (no buck needed).
 
