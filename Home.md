@@ -1,6 +1,6 @@
 # Limitations
 
-The handset only supports a subset of features of ExpressLRS, so to connect successfully the receiver will need to be compiled with
+The handset only supports a subset of features of ExpressLRS, so to connect successfully the receiver will need to be compiled with:
 
 * 500Hz support
 * hybrid switches
@@ -30,3 +30,7 @@ I'm currently leaning to filter cutoffs in the 500 to 1000 Hz region. With the F
 There's a "cheat sheet" to help when assembling the filter board
 
 https://github.com/ExpressLRS/Handset/blob/main/Wiki/images/filter_cheat_sheet.png
+
+# Flashing the GD32 Risc-V
+
+Flashing the dev board is annoyingly finicky, and some boards seem to be worse than others. There's a relatively short window after powering up with the boot button held when DFU is active, so you need to find a sequence that works for you. You can either hold the boot button down and apply power, or you can power up first, then hold boot while pressing reset to enter DFU. Because the boot and reset buttons are small and close together the first way is physically easier, but the second seems to have more predictable timing. The 'upload' button in vscode also has an annoyingly variable amount of delay which makes this harder. If you can't get it working from vscode, use the platformio/advanced/verbose upload option (from within vscode) to see the full command that vscode is using, copy that to a terminal and run it by hand so that you have more control over the timing.
