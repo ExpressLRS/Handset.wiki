@@ -1,3 +1,11 @@
+# Limitations
+
+The handset only supports a subset of features of ExpressLRS, so to connect successfully the receiver will need to be compiled with
+
+* 500Hz support
+* hybrid switches
+* a fixed UID
+
 # Order of assembly for main PCB
 
 There's a gotcha on the order of assembly; if you put the MCU on too early you can't get at one of the headers for the radio carrier. But soldering all the MCU pins is also tricky so you don't want too much stuff in the way when you do it. I messed this up in the latest build and melted one of the radio carrier pin strips while soldering the MCU. So my recommendation:
