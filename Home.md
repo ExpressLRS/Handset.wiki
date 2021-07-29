@@ -1,3 +1,7 @@
+# Updating?
+
+If you're updating the firmware on an existing handset checkout the [What's New](https://github.com/ExpressLRS/Handset/wiki/What's-New) page for info.
+
 # Limitations
 
 The handset only supports a subset of features of ExpressLRS, so to connect successfully the receiver will need to be compiled with:
