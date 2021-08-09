@@ -4,4 +4,4 @@ https://github.com/ExpressLRS/Handset/pull/17 increased the resolution that the 
 
 ## Dynamic Power
 
-https://github.com/ExpressLRS/Handset/pull/13 adds support for automatically adjusting the transmitter power based on the RSSI and LQ from the receiver. It needs (basic) telemetry enabled to work. The power set on the handset becomes the maximum power to use, and if the RSSI and LQ are both high/good the power will be reduced down to the minimum that the radio module can output. The feature is disable by default, add #define USE_DYNAMIC_POWER to user_config.h to enable it.
+https://github.com/ExpressLRS/Handset/pull/13 adds support for automatically adjusting the transmitter power based on the RSSI and LQ from the receiver. It needs (basic) telemetry enabled to work. The power set on the handset becomes the maximum power to use, and if the RSSI and LQ are both high/good the power will be reduced down to the minimum that the radio module can output. The feature is disabled by default, add #define USE_DYNAMIC_POWER to user_config.h to enable it.
