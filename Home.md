@@ -12,6 +12,10 @@ The handset only supports a subset of features of ExpressLRS, so to connect succ
 * hybrid switches
 * a fixed UID
 
+# Where's the 1kHz 12bit mode?
+
+The more experimental features are only enabled in native mode. Unfortunately this needs modified firmware on both the receiver and for betaflight to work. Since my fork of the elrs rx code is based on quite an old version, and my BF code contains some fairly experimental stuff it doesn't seem likely that anyone else would want to use them, but I can make them available if anyone really wants to try. It's likely that these features will become available with mainstream ELRS and BF over time, particularly with the adoption of CRSF V3 for the RX uart. For now, compatibility mode supports up to 500Hz at 10 bits to match ELRS V1.0.
+
 # Order of assembly for main PCB
 
 There's a gotcha on the order of assembly; if you put the MCU on too early you can't get at one of the headers for the radio carrier. But soldering all the MCU pins is also tricky so you don't want too much stuff in the way when you do it. I messed this up in the latest build and melted one of the radio carrier pin strips while soldering the MCU. So my recommendation:
