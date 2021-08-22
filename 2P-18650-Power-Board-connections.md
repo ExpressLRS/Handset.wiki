@@ -1,6 +1,6 @@
 Overview
 
-[![overview of the power board connections](https://github.com/ExpressLRS/Handset/blob/master/images/power/power_overview.jpg)](https://raw.githubusercontent.com/ExpressLRS/Handset/master/images/power/momentary_switch.jpg)
+[![overview of the power board connections](https://github.com/ExpressLRS/Handset/blob/master/images/power/power_overview.jpg)](https://raw.githubusercontent.com/ExpressLRS/Handset/master/images/power/power_overview.jpg)
 
 Momentary switch hookup
 
