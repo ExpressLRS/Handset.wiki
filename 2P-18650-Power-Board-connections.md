@@ -1,11 +1,11 @@
 Overview
 
-![overview of the power board connections](https://github.com/ExpressLRS/Handset/blob/master/images/power/power_overview.jpg)
+[![overview of the power board connections](https://github.com/ExpressLRS/Handset/blob/master/images/power/power_overview.jpg)](https://github.com/ExpressLRS/Handset/blob/master/images/power/power_overview.jpg)
 
 Momentary switch hookup
 
-![momentary switch connections](https://github.com/ExpressLRS/Handset/blob/master/images/power/momentary_switch.jpg)
+[![momentary switch connections](https://github.com/ExpressLRS/Handset/blob/master/images/power/momentary_switch.jpg)](https://github.com/ExpressLRS/Handset/blob/master/images/power/momentary_switch.jpg)
 
 Qi charger connection
 
-![Qi charger connection](https://github.com/ExpressLRS/Handset/blob/master/images/power/Qi_charger_connections.jpg)
+[![Qi charger connection](https://github.com/ExpressLRS/Handset/blob/master/images/power/Qi_charger_connections.jpg)](https://github.com/ExpressLRS/Handset/blob/master/images/power/Qi_charger_connections.jpg)
