@@ -1,3 +1,7 @@
+# NEWS ***WARNING***
+
+Looks like there's a problem with the LEDS on pins A1 and A2 conflicting with the ADC gimbal inputs if the sensors produce outputs below about 0.6V (the forward voltage of the LED). The solution is likely to be to remove the LEDs, but they are on the hidden side of the devboard once it's soldered to the PCB, so I haven't been able to test yet.
+
 # Updating?
 
 If you're updating the firmware on an existing handset checkout the [What's New](https://github.com/ExpressLRS/Handset/wiki/What's-New) page for info.
