@@ -4,7 +4,7 @@ Looks like there's a problem with the LEDS on pins A1 and A2 conflicting with th
 
 Based on the schematic (https://github.com/Xinyuan-LilyGO/LilyGO-T-DisplayGD32/blob/master/Schematic/T_Display_GD32_Schematic.pdf) the blue and green leds should be the ones to remove, but it maybe safer to remove all three in case they aren't always populated accurately. (I just confirmed that blue and green are the right LEDs on the TTGO boards that I have to hand)
 
-Update: I still haven't had time to test removing the LEDs. As a short term fix I've worked around the problem by swapping the signal pins in the plug for the affected gimbal and re-mapping the gimbal channels in user_config.h. Fortunately the LEDs only affect two of the four channels, one on each plug. Since gimbals that output less that 0.6V are relatively unusual in my testing so far there's a good chance that swapping the pins will give you a workable outcome, and is much easier than trying to get the mcu devboard off the PCB to remote the LEDs on an existing build.
+Update: I still haven't had time to test removing the LEDs. As a short term fix I've worked around the problem by swapping the signal pins in the plug for the affected gimbal and re-mapping the gimbal channels in user_config.h. Fortunately the LEDs only affect two of the four channels, one on each plug. Since gimbals that output less that 0.6V are relatively unusual there's a good chance that swapping the pins will give you a workable outcome, and is much easier than trying to get the mcu devboard off the PCB of an existing build.
 
 # Updating?
 
