@@ -29,8 +29,9 @@ The more experimental features are only enabled in native mode. Unfortunately th
 There's a gotcha on the order of assembly; if you put the MCU on too early you can't get at one of the headers for the radio carrier. But soldering all the MCU pins is also tricky so you don't want too much stuff in the way when you do it. I messed this up in the latest build and melted one of the radio carrier pin strips while soldering the MCU. So my recommendation:
 
 1. Solder the passives first
-1. Add the pinstrip for the radio carrier that is between the rows of the mcu pins. Don't add the second radio pinstrip yet - that will give you more space to work with in the next step
-1. Solder the MCU (don't forget the 2x4 pins)
+1. Add the pinstrip for the radio carrier that is between the rows of the mcu pins. Don't add the second radio pinstrip yet - that will give you more space to work with when soldering the MCU
+1. Remove the blue and green LEDs from the MCU devboard - they can interfere with the ADC measurements
+1. Solder the MCU (don't forget the 2x4 pins). Depending on the case you are using you might want to use sockets for the MCU instead of soldering it directly. The plus is being able to remove it easily if you need to, the downside is the extra depth needed at the front of the case.
 1. Add the second pinstrip for the radio
 1. Add the sockets for the active filter (use turned pin if building with the FNW case as the lower profile gives more vertical space)
 1. Add the remaining sockets for switches etc
